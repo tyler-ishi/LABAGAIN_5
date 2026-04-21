@@ -1,0 +1,10 @@
+---
+title: "AP is the GOAT"
+---
+
+This is a Quarto website.
+
+Welcome to the AP Fan Page! This is a website where you can see what CDT AP from Thailand is all about. Contact CDT T.I
+for any questions or concerns.
+
+To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
